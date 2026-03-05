@@ -7,9 +7,9 @@
 <?import javafx.scene.layout.Pane?>
 <?import javafx.scene.text.Font?>
 
-<Pane maxHeight="1.7976931348623157E308" maxWidth="1.7976931348623157E308" minHeight="-Infinity" minWidth="-Infinity" prefHeight="500.0" prefWidth="850.0" style="-fx-background-color: #A9A9A9; -fx-background-image: url('fontquebanque.png');" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1">
+<Pane id="5" maxHeight="1.7976931348623157E308" maxWidth="1.7976931348623157E308" minHeight="-Infinity" minWidth="-Infinity" prefHeight="500.0" prefWidth="850.0" style="-fx-background-color: #A9A9A9; -fx-background-image: url('fontquebanque.png');" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="TicketMachine">
    <children>
-      <ImageView fitHeight="519.0" fitWidth="833.0" layoutY="62.0" pickOnBounds="true" preserveRatio="true">
+      <ImageView id="4" fitHeight="519.0" fitWidth="833.0" layoutY="62.0" pickOnBounds="true" preserveRatio="true">
          <image>
             <Image url="@fontquebanque.png" />
          </image>
@@ -19,17 +19,17 @@
             <Font name="SansSerif Bold" size="24.0" />
          </font>
       </Label>
-      <Button alignment="TOP_LEFT" contentDisplay="TOP" layoutX="381.0" layoutY="139.0" mnemonicParsing="false" prefHeight="117.0" prefWidth="253.0" style="-fx-text-fill: #007a33; -fx-font-size: 24; -fx-background-color: white;" text="Dépôt" textAlignment="CENTER" textFill="#09b94d">
+      <Button id="2" alignment="TOP_LEFT" contentDisplay="TOP" layoutX="381.0" layoutY="139.0" mnemonicParsing="false" prefHeight="117.0" prefWidth="253.0" style="-fx-text-fill: #007a33; -fx-font-size: 24; -fx-background-color: white;" text="Dépôt" textAlignment="CENTER" textFill="#09b94d">
          <font>
             <Font name="SansSerif Bold Italic" size="24.0" />
          </font>
       </Button>
-      <Button alignment="TOP_LEFT" contentDisplay="TOP" layoutX="65.0" layoutY="289.0" mnemonicParsing="false" prefHeight="117.0" prefWidth="253.0" style="-fx-text-fill: #007a33; -fx-font-size: 24; -fx-background-color: white;" text="Obtenir de l'aide" textAlignment="CENTER" textFill="#09b94d">
+      <Button id="3" alignment="TOP_LEFT" contentDisplay="TOP" layoutX="65.0" layoutY="289.0" mnemonicParsing="false" prefHeight="117.0" prefWidth="253.0" style="-fx-text-fill: #007a33; -fx-font-size: 24; -fx-background-color: white;" text="Obtenir de l'aide" textAlignment="CENTER" textFill="#09b94d">
          <font>
             <Font name="SansSerif Bold Italic" size="24.0" />
          </font>
       </Button>
-      <Button alignment="TOP_LEFT" contentDisplay="TOP" layoutX="65.0" layoutY="139.0" mnemonicParsing="false" prefHeight="117.0" prefWidth="253.0" style="-fx-text-fill: #007a33; -fx-font-size: 24; -fx-background-color: white;" text="Retrait" textAlignment="CENTER" textFill="#09b94d">
+      <Button id="1" alignment="TOP_LEFT" contentDisplay="TOP" layoutX="65.0" layoutY="139.0" mnemonicParsing="false" prefHeight="117.0" prefWidth="253.0" style="-fx-text-fill: #007a33; -fx-font-size: 24; -fx-background-color: white;" text="Retrait" textAlignment="CENTER" textFill="#09b94d">
          <font>
             <Font name="SansSerif Bold Italic" size="24.0" />
          </font>
