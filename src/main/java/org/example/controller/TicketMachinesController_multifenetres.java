@@ -26,16 +26,16 @@ public class TicketMachinesController_multifenetres extends Application {
         TicketMachine ticketMachine2 = new TicketMachine();
         TicketMachineLot ticketMachineLot = new TicketMachineLot();
 
-        FXMLLoader fxmlLoader2 = new FXMLLoader(getClass().getResource("/view/TicketMachine2.fxml"));
-        fxmlLoader2.setControllerFactory(new Callback<Class<?>, Object>() {
-            @Override
-            public Object call(Class<?> param) {
-                TicketMachineGraphicalController ticketMachine2GraphicalController = new TicketMachineGraphicalController(ticketMachineLot, ticketMachine2);
-                return ticketMachine2GraphicalController;
-            }
-        });
-        Parent root2 = fxmlLoader2.load();
-        Scene scene2 = new Scene(root2, 600, 400);
+//        FXMLLoader fxmlLoader2 = new FXMLLoader(getClass().getResource("/view/TicketMachine2.fxml"));
+//        fxmlLoader2.setControllerFactory(new Callback<Class<?>, Object>() {
+//            @Override
+//            public Object call(Class<?> param) {
+//                TicketMachineGraphicalController ticketMachine2GraphicalController = new TicketMachineGraphicalController(ticketMachineLot, ticketMachine2);
+//                return ticketMachine2GraphicalController;
+//            }
+//        });
+//        Parent root2 = fxmlLoader2.load();
+//        Scene scene2 = new Scene(root2, 600, 400);
 
         FXMLLoader fxmlLoader1 = new FXMLLoader(getClass().getResource("/view/TicketMachine.fxml"));
         fxmlLoader1.setControllerFactory(new Callback<Class<?>, Object>() {
@@ -47,7 +47,7 @@ public class TicketMachinesController_multifenetres extends Application {
                     public void changed(ObservableValue<? extends Boolean> observable, Boolean oldValue, Boolean newValue) {
                         Stage secondaryStage = new Stage();
                         secondaryStage.setTitle("Ticket Vending Machines");
-                        secondaryStage.setScene(scene2);
+//                        secondaryStage.setScene(scene2);
                         secondaryStage.show();
                     }
                 };
